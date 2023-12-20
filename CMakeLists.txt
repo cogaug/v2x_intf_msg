@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(v2x_caselab_msgs_itt)
+project(case_msgs)
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-Wall -Wextra -Wpedantic)
@@ -10,6 +10,17 @@ find_package(ament_cmake REQUIRED)
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
+
+find_package(rosidl_default_generators REQUIRED)
+rosidl_generate_interfaces(${PROJECT_NAME}
+  "msg/Negotiation.msg"
+  "msg/Objects.msg"
+  "msg/OtherVehicle.msg"
+  "msg/Recognition.msg"
+  "msg/Required.msg"
+  "msg/Situation.msg"
+  "msg/SituationScene.msg"
+)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
