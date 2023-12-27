@@ -1,4 +1,4 @@
-# v2x_msgs
+# v2x_intf_msg
 
-V2X interface message 테스트를 위한 ROS2 package
+V2X interface message package for ROS2
 
