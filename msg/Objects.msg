@@ -1,4 +1,4 @@
-int32[] datetime
+int32[] detection_time
 float32[] object_position
 float32 object_velocity
 float32 object_heading
