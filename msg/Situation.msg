@@ -1,5 +1,5 @@
 int32 vehicle_id
-int32[] datetime
+int32[] vehicle_time
 float32[] vehicle_pose
 float32 vehicle_velocity
 int32 vehicle_state
