@@ -7,4 +7,4 @@ int32[] vehicle_time # [year, month, day, hour, minute, second, microsecond] 순
 float32[] vehicle_position # [latitude, longitude] 순서로 latitude는 -90 ~ 90, longitude는 -180 ~ 180 범위의 값을 가짐
 
 # 인식 객체 정보 - 최대 256개
-v2x_msgs/Objects[] object_data
+v2x_msgs/Object[] object_data
