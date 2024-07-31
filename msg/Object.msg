@@ -14,5 +14,5 @@ float32 object_heading
 # unknown(0), vehicle(1), vru(2), animal(3), ...
 int32 object_class
 
-# 인식 정확도 (1~100퍼센트)
-float32 recognition_accuracy
+# 인식 정확도 (1~100퍼센트), 0(Unknown) or 101(Unavailable)
+int32 recognition_accuracy
