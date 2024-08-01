@@ -4,5 +4,5 @@ float32[] vehicle_position
 float32 vehicle_velocity
 int32 vehicle_state
 float32[] vehicle_path
-v2x_msgs/OtherVehicle[] other_vehicles
-v2x_msgs/SituationScene[] situation_s
+v2x_intf_msg/OtherVehicle[] other_vehicles
+v2x_intf_msg/SituationScene[] situation_s
