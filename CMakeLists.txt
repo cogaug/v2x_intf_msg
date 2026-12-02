@@ -17,6 +17,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Object.msg"
   "msg/OtherVehicle.msg"
   "msg/Recognition.msg"
+  "msg/RecognitionEx.msg"
   "msg/Required.msg"
   "msg/Situation.msg"
   "msg/SituationScene.msg"
