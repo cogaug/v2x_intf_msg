@@ -1,7 +1,7 @@
 int32 vehicle_id
 int32[] vehicle_time
 float32[] vehicle_position
-float32[] vehicle_heading
+float32 vehicle_heading
 float32 vehicle_velocity
 float32 vehicle_acceleration
 int32 vehicle_class

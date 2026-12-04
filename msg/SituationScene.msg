@@ -1,2 +1,2 @@
 int32 scenario_type
-float32[] vehicle_taget_path
+v2x_intf_msg/Path[] vehicle_taget_path
