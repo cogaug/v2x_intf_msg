@@ -1,5 +1,7 @@
 int32 other_vehicle_id
 float32[] other_vehicle_position
+float32 other_vehicle_heading
 float32 other_vehicle_velocity
+float32[] other_vehicle_acceleration
 int32 other_vehicle_state
-float32[] other_vehicle_path
+v2x_intf_msg/Path[] other_vehicle_path
